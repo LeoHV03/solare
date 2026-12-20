@@ -1,3 +1,4 @@
+
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "main": ".open-next/worker.js",
@@ -6,6 +7,10 @@
   "compatibility_flags": [
     "global_fetch_strictly_public"
   ],
+  "vars": {
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_LiFXu_2UeYRJ32P6KK55Iw_LhpF9Bbg",
+    "NEXT_PUBLIC_SUPABASE_URL": "https://ygtnajlhektcjiohkwno.supabase.co"
+  },
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
